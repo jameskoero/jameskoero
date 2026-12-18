@@ -136,3 +136,7 @@ Leak-free scikit-learn pipeline, hold-out ROC-AUC 0.8661 with bootstrap 95% inte
 > I came into ML from geophysics, where a wrong model can mean a wrong drilling decision. That is why every model I ship comes with what its number means, and what it does not.
 
 <img src="assets/footer.svg" alt="Building from Kisumu, Kenya, one model at a time" width="100%">
+
+### Publications
+- Calibration of deep amortised posteriors for magnetotelluric inversion: a trans-dimensional Markov chain Monte Carlo benchmark under distribution shift and on field data. Preprint (not peer reviewed), ESS Open Archive: https://doi.org/10.22541/essoar.15013558/v1
+- Code: https://doi.org/10.5281/zenodo.24836251
