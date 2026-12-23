@@ -88,9 +88,9 @@ Credit-default model on German Credit data (GradientBoosting). Cost-optimised th
 <a href="https://github.com/jameskoero/loan-risk-assessment">Code</a> | <a href="https://jameskoero-loan-risk-assessment-h84.vercel.app/">App</a>
 </td>
 <td valign="top" width="50%">
-<b>💰 AfriSalaries</b><br>
-Salary-band classifier across 8 African markets (FastAPI, XGBoost, TF-IDF, SHAP). 1,526 real records, 59.5% band accuracy. Two regression designs rejected on validation grounds.<br>
-<a href="https://github.com/jameskoero/afrisalaries">Code</a> | <a href="https://afrisalaries.vercel.app">App</a>
+<b>💰 AfriCareer Intelligence</b><br>
+Salary and career platform for Africa (formerly AfriSalaries), used by non-engineers. Pay model: 66.5% three-band accuracy on rolling 2023 to 2025 data; four newer designs tested, none beat it. Career agent with user approval and CV processing, built and tested.<br>
+<a href="https://jameskoero.github.io/work/afrisalaries/">Case study</a> | <a href="https://africareer.vercel.app">App</a>
 </td>
 </tr>
 <tr>
@@ -101,8 +101,8 @@ Open dataset and API on Kenya's 39 Olympic golds, with a four-dimension governan
 </td>
 <td valign="top" width="50%">
 <b>🏢 ChurchOS</b><br>
-Multi-tenant church management SaaS: JWT auth, 5-role access control, finance audit log, M-Pesa and Flutterwave integration. Phase 1 live.<br>
-<a href="https://github.com/jameskoero/ChurchOS">Code</a> | <a href="https://churchos-app.vercel.app">App</a>
+Multi-tenant church management SaaS, live and used by non-engineers. LangGraph AI assistant, RAG document search, 5-role access control, finance audit log and M-Pesa.<br>
+<a href="https://jameskoero.github.io/work/churchos/">Case study</a> | <a href="https://churchos-app.vercel.app">App</a>
 </td>
 </tr>
 <tr>
@@ -124,8 +124,8 @@ Leak-free scikit-learn pipeline, hold-out ROC-AUC 0.8661 with bootstrap 95% inte
 ## 🎯 Currently
 
 - Building Sokoni, a WhatsApp AI sales agent for Kenyan SMEs. The backend is scaffolded and the agent logic is not built yet.
-- Learning retrieval-augmented generation and model fine-tuning. Nothing shipped yet.
-- **Open to remote Machine Learning Engineer, MLOps and Applied Scientist roles.**
+- Learning model fine-tuning. Nothing shipped in it yet.
+- **Open to remote Applied AI Engineer, Machine Learning Engineer, MLOps and Applied Scientist roles.**
 
 ## 🎓 Education and certifications
 
